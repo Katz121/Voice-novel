@@ -1,5 +1,16 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+# cache (jobs + output audio/video)
+/.cache
+
+# env (API keys - ห้าม push!)
+.env.local
+.env*.local
+
+# test files
+test_*.mp3
+test_*.png
+
 # dependencies
 /node_modules
 /.pnp
